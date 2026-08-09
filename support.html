@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — AI Notes</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a20; --muted: #6b6577; --border: #e6e2da;
+    --accent: #5b4ce0; --card: #f7f4ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101014; --fg: #ececee; --muted: #9a93a8; --border: #26242e;
+      --accent: #9c8dff; --card: #17171c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; font-size: 17px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 80px; }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 22px; margin-bottom: 8px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 20px; margin: 40px 0 10px; letter-spacing: -0.01em; }
+  h3 { font-size: 17px; margin: 24px 0 6px; }
+  .muted { color: var(--muted); font-size: 15px; }
+  .lead { color: var(--muted); font-size: 16px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .callout {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 16px 18px; margin: 22px 0;
+  }
+  nav { margin: 26px 0 0; font-size: 15px; }
+  nav a { margin-right: 18px; }
+  footer {
+    margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 15px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Support</h1>
+  <p class="lead">AI Notes: Voice to Text</p>
+</header>
+
+<div class="callout">
+  Nothing here answering it? Write to
+  <a href="mailto:codiee.development@gmail.com">codiee.development@gmail.com</a> and say which iPhone and
+  which iOS version you are on. Replies usually come the same day.
+</div>
+
+<h2>Recording</h2>
+
+<h3>The app is not hearing me</h3>
+<p>Open <strong>Settings → AI Notes</strong> on your iPhone and check that
+<strong>Microphone</strong> is on. If it is, close the app fully and open it
+again — another app holding the microphone, usually a call, can keep it.</p>
+
+<h3>Can I record a phone call?</h3>
+<p>No. iOS does not let any app record calls, and this one is no exception.</p>
+
+<h3>What happens if I lock the screen?</h3>
+<p>Recording carries on. Come back to the app to stop it and keep the note.</p>
+
+<h2>Words on screen</h2>
+
+<h3>Why is there no live text?</h3>
+<p>Live text needs a language model that is not part of the app — it is about
+460 MB, and it is downloaded once, from the banner at the top of the Notes
+screen. Until then notes are still transcribed, just after you stop rather than
+while you speak.</p>
+
+<h3>It says live text is not available in this language</h3>
+<p>That message comes from Apple's own speech recognition, which supports a
+short list of languages and needs each one downloaded. The 460 MB model above
+does not have that limit — it handles every language it was trained on without
+being told which one you are speaking.</p>
+
+<h3>The transcript got a word wrong</h3>
+<p>Recognition runs entirely on the phone, and on-device recognition is worse
+than the kind that sends your voice to a server. That is the trade this app
+makes on purpose. Speaking a little closer to the phone and away from a fan or
+an open window helps more than anything else.</p>
+
+<h2>Summaries and tasks</h2>
+
+<h3>My summaries are shorter than I expected</h3>
+<p>The richest summaries are written by Apple Intelligence, which needs iOS 26
+on a supported iPhone with Apple Intelligence switched on. Without it the app
+still produces a summary, key points and tasks — worked out from the transcript
+itself rather than written by a model. The note tells you which one it used.</p>
+
+<h3>It missed a task I mentioned</h3>
+<p>Tasks are found from what you actually said. "I need to call the bank" is
+caught; "the bank, maybe" is not. Saying it as an instruction makes it far more
+reliable.</p>
+
+<h2>Subscription</h2>
+
+<h3>What is free?</h3>
+<p>The first notes you make are free, in full — recording, transcript, summary
+and tasks. AI Notes PRO removes the limit on how many you can make.
+Everything you have already recorded stays yours either way, with or without
+PRO.</p>
+
+<h3>How do I cancel?</h3>
+<p>On your iPhone: <strong>Settings → your name → Subscriptions →
+AI Notes</strong>, then Cancel. It is also linked from
+<strong>Settings → Manage subscription</strong> inside the app. Cancelling
+stops the next payment; the subscription runs to the end of the period you have
+paid for.</p>
+
+<h3>I paid and it still says I have not</h3>
+<p>Tap <strong>Restore purchases</strong> in the app's settings, on the same
+Apple Account you paid with. If it still does not come back, send us the date
+of the purchase and we will sort it out.</p>
+
+<h3>Can I get a refund?</h3>
+<p>Refunds are handled by Apple, not by us — <a
+href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Tell us
+too if something went wrong; it is usually a bug we would want to fix.</p>
+
+<h2>Your recordings</h2>
+
+<h3>Where are they kept?</h3>
+<p>On your iPhone, inside the app. They are not uploaded anywhere.</p>
+
+<h3>Will they be in my iCloud backup?</h3>
+<p>Yes, if you back up your iPhone to iCloud — the same as any other app's
+files. That backup is Apple's, and encrypted.</p>
+
+<h3>How do I delete one?</h3>
+<p>Swipe it away in the Notes list, or open it and use <strong>Delete</strong>
+in the menu. The recording and its transcript go with it, and deleting the app
+removes everything at once.</p>
+
+<footer>
+  <p>AI Notes is made by codiee.<br>
+  <a href="mailto:codiee.development@gmail.com">codiee.development@gmail.com</a></p>
+  <nav>
+    <a href="./index.html">Home</a>
+    <a href="./support.html">Support</a>
+    <a href="https://docs.google.com/document/d/1cqlchdGMvd5LgUmaCT-z2dbZ6Howh9cari4yZ0T4aEA/edit?usp=sharing">Privacy</a>
+    <a href="https://docs.google.com/document/d/1N_0RqGgM3RHNDWNLcv8DhsAzVLteelA50wPEKYRu9kk/edit?usp=sharing">Terms</a>
+  </nav>
+</footer>
+</div>
+</body>
+</html>
